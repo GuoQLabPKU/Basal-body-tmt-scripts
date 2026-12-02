@@ -1,0 +1,8 @@
+# Direct runtime dependencies for headless commands and tests.
+matplotlib==3.9.4
+mrcfile==1.5.4
+numpy==2.4.6
+pandas==2.3.3
+scikit-learn==1.7.2
+scipy==1.17.1
+starfile==0.5.2

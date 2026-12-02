@@ -1,0 +1,3 @@
+# Module-local alias for the locked headless environment.
+# The actual pins live in the candidate root; do not add version ranges here.
+-r ../requirements-lock.txt
