@@ -1,0 +1,17 @@
+# Full dependency lock for Windows x86-64 / CPython 3.12.
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+matplotlib==3.9.4
+numpy==2.4.6
+packaging==26.4
+pandas==2.3.3
+pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+pytz==2026.6
+scipy==1.17.1
+starfile==0.5.2
+typing-extensions==4.16.0
+tzdata==2026.6
