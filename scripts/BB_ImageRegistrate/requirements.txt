@@ -1,0 +1,10 @@
+# Direct runtime dependencies; use requirements-lock.txt for the tested full environment.
+matplotlib==3.9.4
+mrcfile==1.5.4
+numpy==2.4.6
+pandas==2.3.3
+# scikit-image's estimate_sigma() calls PyWavelets for default NLM denoising.
+PyWavelets==1.8.0
+scikit-image==0.25.2
+scipy==1.17.1
+starfile==0.5.2
